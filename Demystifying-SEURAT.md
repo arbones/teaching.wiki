@@ -1,7 +1,15 @@
 # Graph-Based Cell Clustering: FindNeighbors and FindClusters
-The `FindNeighbors()` and `FindClusters()` functions are central to the graph-based clustering approach utilized by Seurat for single-cell RNA sequencing (scRNA-seq) data analysis. This approach allows for the unsupervised identification of cell populations with similar gene expression profiles, which can then be annotated as cell types or states.  
+The `FindNeighbors()` and `FindClusters()` functions are central to the graph-based clustering approach utilized by Seurat for single-cell RNA sequencing (scRNA-seq) data analysis.  
+This video shows how to perform the unsupervised identification of cell populations with similar gene expression profiles, which can then be annotated as cell types or states.  
 
-https://www.youtube.com/watch?v=2uWntW4m-Vk
+
+
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=2uWntW4m-Vk">
+    <img src="https://github.com/arbones/teaching/blob/main/figs/GraphBased_clustering_thumbnail.png" width="500">
+  </a>
+</div>
 
 ## `FindNeighbors()`
 The `FindNeighbors()` function is the first step in Seurat's graph-based clustering workflow, responsible for constructing a cell-cell similarity graph.  
